@@ -1,0 +1,144 @@
+### CREATE A NEW PRODUCT (POST)
+POST http://10.0.9.246:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Classic T-Shirt",
+  "description": "A comfortable and stylish cotton t-shirt.",
+  "price": 19.99,
+  "image_url": "https://example.com/images/tshirt.jpg",
+  "category": "Apparel",
+  "stock": 150
+}
+
+
+
+### GET ALL PRODUCTS (GET)
+GET http://10.178.216.151:3000/api/products
+
+### CREATE ANOTHER PRODUCT (POST)
+
+POST http://10.178.216.151:3000/api/products
+{
+  "name": "Modern Wireless Mouse",
+  "description": "A sleek and ergonomic mouse for productivity.",
+  "price": 49.50,
+  "image_url": "https://i.imgur.com/k4t0iGe.jpeg",
+  "category": "Electronics",
+  "stock": 85
+}
+
+### CREATE A NEW PRODUCT WITH MULTIPLE IMAGES
+POST http:// 192.168.100.10:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Stylish Blue Backpack",
+  "description": "A durable and stylish backpack for daily use.",
+  "price": 79.99,
+  "image_urls": [
+    "https://thvnext.bing.com/th/id/OIF.xIE7aCqMcSPe0t91nvQFmQ?w=301&h=181&c=7&r=0&o=7&cb=12&pid=1.7&rm=3",
+    "data:image/webp;base64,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",
+    "data:image/webp;base64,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"
+  ],
+  "category": "Accessories",
+  "stock": 50
+}
+GET http://192.168.100.10:3000/api/products
+### ==================================
+###           AUTH ROUTES
+### ==================================
+
+### ------------------------------
+### SIGN UP a new user
+POST http://10.178.216.151:3000/api/auth/signup
+Content-Type: application/json
+
+{
+  "name": "John Doe",
+  "email": "john.doe@example.com",
+  "password": "Password123"
+}
+
+
+### ------------------------------
+### LOG IN with correct credentials
+POST http://10.178.216.151:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "password": "Password123"
+}
+
+
+### ------------------------------
+### LOG IN with WRONG credentials
+POST http://192.168.100.10:3000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "john.doe@example.com",
+  "password": "WrongPassword123"
+}
+### Get a user ID for testing
+GET http://192.168.100.10:3000/api/auth/users
+### ==================================
+###        CART & ORDER ROUTES
+### ==================================
+
+### ------------------------------
+### ADD item to cart
+POST http://192.168.100.10:3000/api/cart
+Content-Type: application/json
+
+{
+  "user_id": "68f39a74543cde2e6b3f8fb7",
+  "product_id": "68f3991b545be28f4965ea51",
+  "quantity": 2
+}
+
+
+### ------------------------------
+### VIEW user's cart
+GET http://192.168.100.10:3000/api/cart/68f39a74543cde2e6b3f8fb7
+
+
+### ------------------------------
+### CREATE an order
+POST http://192.168.100.10:3000/api/orders
+Content-Type: application/json
+
+{
+  "user_id": "68f39a74543cde2e6b3f8fb7",
+  "items": [
+    {
+      "product_id": "68f3991b545be28f4965ea51",
+      "quantity": 2,
+      "price": 19.99
+    }
+  ],
+  "total_amount": 39.98
+}
+
+### ------------------------------
+### VIEW user's order history
+GET http://192.168.100.10:3000/api/orders/68f39a74543cde2e6b3f8fb7
+### CREATE A NEW PRODUCT WITH MULTIPLE IMAGES
+POST http://192.168.100.10:3000/api/products
+Content-Type: application/json
+
+{
+  "name": "Stylish Blue Backpack",
+  "description": "A durable and stylish backpack for daily use, perfect for school or hiking. Made from water-resistant materials.",
+  "price": 79.99,
+  "image_urls": [
+    "https://i.imgur.com/K5N3z32.jpeg",
+    "https://i.imgur.com/gT72v1N.jpeg",
+    "https://i.imgur.com/afS19pX.jpeg"
+  ],
+  "category": "Accessories",
+  "stock": 50,
+  "average_rating": 4,
+  "review_count": 12
+}
